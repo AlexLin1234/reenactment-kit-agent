@@ -1,0 +1,29 @@
+Job Title: Senior Backend Engineer
+
+Company: Meridian Labs
+
+About the Role:
+We are looking for a Senior Backend Engineer to join our platform team. You will design
+and own core infrastructure services, mentor junior engineers, and collaborate closely
+with product and ML teams to ship reliable, scalable systems.
+
+Responsibilities:
+- Design, build, and operate distributed backend services in Python and/or Go
+- Own reliability and observability for high-traffic APIs (>10k RPS)
+- Lead technical design reviews and mentor 2-3 junior engineers
+- Partner with the ML team to productionize models (REST/gRPC endpoints, feature pipelines)
+- Drive adoption of best practices: testing, CI/CD, on-call runbooks
+
+Required Qualifications:
+- 5+ years of backend engineering experience
+- Strong proficiency in Python (FastAPI, Django, or Flask) or Go
+- Experience with distributed systems: Kafka, Redis, or similar message/cache layers
+- Solid understanding of SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Experience with containerization and orchestration (Docker, Kubernetes)
+- Track record of owning production services end-to-end
+
+Nice to Have:
+- Experience with ML infrastructure or data pipelines
+- Contributions to open-source projects
+- Prior experience in a tech lead or staff engineer role
+- Familiarity with Rust or other systems languages

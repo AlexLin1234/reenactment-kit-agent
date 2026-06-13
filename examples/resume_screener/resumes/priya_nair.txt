@@ -1,0 +1,33 @@
+PRIYA NAIR
+priya.nair@proton.me | github.com/pnair-dev | Seattle, WA
+
+EXPERIENCE
+
+Senior Software Engineer — Amazon (2019–Present)
+- Backend tech lead for the Alexa Smart Home device management service (Python/FastAPI)
+- Service handles 25k RPS; on-call owner for 3 years with < 0.01% error rate
+- Designed event-driven pipeline using SQS + Lambda replacing a cron-based system,
+  cutting processing lag from 8 minutes to under 10 seconds
+- Introduced Kafka for real-time device telemetry ingestion; now processes 2M events/day
+- Mentored 4 junior and mid-level engineers; ran internal Python best-practices guild
+- Collaborated with Alexa ML team to deploy intent classification model endpoints (gRPC)
+
+Software Engineer — Microsoft (2017–2019)
+- Developed backend services for Azure IoT Hub in C# and Python
+- Built data pipeline for device telemetry using Azure Event Hubs and Cosmos DB
+- Contributed to open-source Azure SDK for Python (30+ merged PRs)
+
+EDUCATION
+M.S. Computer Science, University of Washington, 2017
+B.Tech Electronics & Communication, NIT Trichy, 2015
+
+SKILLS
+Languages: Python (expert), C# (intermediate), Go (beginner)
+Frameworks: FastAPI, Flask, .NET Core
+Messaging: Kafka, SQS, Azure Event Hubs
+Databases: PostgreSQL, DynamoDB, Cosmos DB, Redis
+Infrastructure: Docker, Kubernetes (EKS), Terraform
+ML infra: SageMaker endpoints, gRPC model serving
+
+OPEN SOURCE
+Contributor: Azure SDK for Python, boto3
