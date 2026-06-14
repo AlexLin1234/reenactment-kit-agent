@@ -1,4 +1,11 @@
 import asyncio
+import pathlib
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(pathlib.Path(__file__).parent / ".env")
+except ImportError:
+    pass
 
 from examples.auto_mode import input_with_fallback
 
