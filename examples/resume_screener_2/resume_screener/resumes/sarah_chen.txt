@@ -1,0 +1,35 @@
+SARAH CHEN
+sarah.chen@email.com | github.com/schen | San Francisco, CA
+
+EXPERIENCE
+
+Staff Engineer — Stripe (2021–Present)
+- Architected and led the migration of the payment routing service from a monolith to
+  event-driven microservices using Kafka and Go, reducing p99 latency by 38%
+- Own a suite of gRPC APIs serving 80k+ RPS with 99.99% uptime SLA
+- Technical lead for a team of 6 engineers; conduct weekly design reviews and 1:1s
+- Built internal ML feature serving platform (Python/FastAPI) used by 4 ML teams
+- Drove company-wide adoption of OpenTelemetry for distributed tracing
+
+Senior Backend Engineer — Lyft (2018–2021)
+- Designed ride-matching service backend in Python (Flask); handled 15k RPS at peak
+- Led PostgreSQL-to-CockroachDB migration for the driver payments system (zero downtime)
+- Implemented Redis-based rate limiting layer for partner API, cutting abuse by 90%
+- Mentored 3 junior engineers; 2 promoted to mid-level during tenure
+
+Backend Engineer — Square (2016–2018)
+- Built transaction processing microservices in Python and Java
+- Improved test coverage from 42% to 87% across the payments team
+
+EDUCATION
+B.S. Computer Science, UC Berkeley, 2016
+
+SKILLS
+Languages: Go (expert), Python (expert), Java (intermediate), Rust (learning)
+Infrastructure: Kubernetes, Docker, Kafka, Redis, PostgreSQL, CockroachDB, MongoDB
+Observability: OpenTelemetry, Datadog, PagerDuty
+ML infra: FastAPI, feature stores, model serving pipelines
+
+OPEN SOURCE
+Maintainer: kafka-go-consumer-utils (800+ GitHub stars)
+Contributor: OpenTelemetry Go SDK
